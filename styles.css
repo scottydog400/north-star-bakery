@@ -1,0 +1,327 @@
+:root {
+  --bg-cream: #FAF4EC;
+  --surface-white: #FFFFFF;
+  --brand-brown: #5C341E;
+  --accent-rust: #B85D2B;
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 
+   1. BASE RESET & TYPOGRAPHY 
+*/
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--brand-brown);
+  background-color: var(--bg-cream);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--brand-brown);
+  line-height: 1.25;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  color: var(--surface-white);
+  margin-bottom: 0.35rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  border-bottom: 2px solid var(--accent-rust);
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--accent-rust);
+  font-weight: 600;
+}
+
+a:hover,
+a:focus {
+  color: var(--brand-brown);
+  text-decoration: underline;
+}
+
+/* Responsive Media Scaling */
+img,
+picture,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 
+   2. HEADER & NAVIGATION (Flexbox)
+   */
+header {
+  background-color: var(--brand-brown);
+  color: var(--surface-white);
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header img {
+  width: 100px;
+  height: auto;
+  border-radius: 50%;
+  background-color: var(--surface-white);
+  padding: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+header p {
+  max-width: 600px;
+  margin: 0 0 1rem;
+}
+
+header nav {
+  width: 100%;
+  max-width: 720px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+nav a {
+  display: block;
+  padding: 0.55rem 1rem;
+  background-color: var(--accent-rust);
+  color: var(--surface-white);
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: var(--surface-white);
+  color: var(--brand-brown);
+  text-decoration: none;
+}
+
+/* 
+   3. MAIN CONTENT & SECTION CARDS (Mobile-First Flexbox)
+ */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+section {
+  background-color: var(--surface-white);
+  padding: 1.25rem;
+  border-radius: 8px;
+  border: 1px solid var(--brand-brown);
+}
+
+section ul {
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+section li {
+  margin-bottom: 0.6rem;
+}
+
+section li:last-child {
+  margin-bottom: 0;
+}
+
+section > img,
+picture img {
+  border-radius: 6px;
+  margin-bottom: 0.85rem;
+}
+
+figure {
+  margin: 1rem 0 0;
+  background-color: var(--bg-cream);
+  padding: 0.75rem;
+  border-radius: 6px;
+  border: 1px solid var(--brand-brown);
+}
+
+figure img {
+  border-radius: 4px;
+}
+
+figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  font-style: italic;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: 0.75rem;
+}
+
+address {
+  font-style: normal;
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+/* 
+   4. PRE-ORDER & INQUIRY FORM (contact.html)
+   */
+fieldset {
+  border: 2px solid var(--brand-brown);
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+legend {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--brand-brown);
+  padding: 0 0.5rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.65rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--brand-brown);
+  background-color: var(--bg-cream);
+  border: 1px solid var(--brand-brown);
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--accent-rust);
+  background-color: var(--surface-white);
+}
+
+button[type="submit"] {
+  background-color: var(--brand-brown);
+  color: var(--surface-white);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background-color: var(--accent-rust);
+}
+
+/* 
+   5. FOOTER (Flexbox)
+ */
+footer {
+  background-color: var(--brand-brown);
+  color: var(--surface-white);
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+footer p {
+  margin: 0;
+}
+
+footer nav {
+  width: 100%;
+  max-width: 720px;
+}
+
+/*
+   6. RESPONSIVE MEDIA QUERY (Tablet & Desktop: 768px+)
+   */
+@media (min-width: 768px) {
+  header {
+    padding: 2rem;
+  }
+
+  nav ul {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+  }
+
+  nav a {
+    padding: 0.5rem 1.25rem;
+  }
+
+  main {
+    padding: 2rem 1.5rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+ /* Keep the first section full width */
+main > section:first-child {
+  flex: 1 1 100%;
+}
+
+  /* Remaining sections arrange side-by-side in responsive Flexbox columns */
+  main > section {
+    flex: 1 1 280px;
+  }
+}
