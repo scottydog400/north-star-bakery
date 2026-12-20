@@ -324,6 +324,7 @@ main > section:first-child {
   main > section {
     flex: 1 1 280px;
   }
+}
   /*
    7. TOUCHSTONE 4: INTERACTIVE MENU & FORM VALIDATION
    */
