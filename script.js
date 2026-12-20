@@ -417,7 +417,7 @@ function validateContactForm(event) {
 
   if (successBox) {
     if (isValid) {
-      successBox.textContent = "Thank you, " + nameValue + "! Your request passed validation and is ready to submit.";
+      successBox.textContent = "Thank you, " + nameValue + "! Your request has been received.";
       successBox.hidden = false;
       event.target.reset();
     } else {
