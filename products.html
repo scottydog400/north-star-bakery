@@ -21,44 +21,40 @@
     </nav>
   </header>
 
-  <main>
+<main>
     <section>
       <h2>Our Bakery Menu</h2>
-      <p>All breads, pastries, and cakes are made daily in small batches using regionally milled organic flour and locally sourced dairy and fruit. To reserve items for pickup, please visit our <a href="contact.html">Contact &amp; Pre-Order page</a>.</p>
-      <figure>
-        <img src="bakery-signature-loaf_c.png" alt="Flour-dusted North Star Signature Sourdough loaf resting in a striped linen towel" width="600" height="400">
-        <figcaption>Our Signature Loaf: 36-hour cold-fermented Minnesota heritage wheat sourdough with a caramelized crust and tender open crumb ($7.50).</figcaption>
-      </figure>
+      <p>All breads, pastries, and cakes are made daily in small batches using regionally milled organic flour and locally sourced dairy and fruit. Save your favorites below, then visit our <a href="contact.html">Contact &amp; Pre-Order page</a> to reserve them for pickup.</p>
+      <div class="menu-gallery">
+        <figure>
+          <img src="bakery-signature-loaf_c.png" alt="Flour-dusted North Star Signature Sourdough loaf resting in a striped linen towel" width="600" height="400">
+          <figcaption>Our Signature Loaf: 36-hour cold-fermented Minnesota heritage wheat sourdough with a caramelized crust and tender open crumb ($7.50).</figcaption>
+        </figure>
+        <figure>
+          <img src="bakery-bread_c.png" alt="Crusty artisan sourdough and seeded loaves displayed on parchment paper inside a bakery case" width="600" height="400">
+          <figcaption>Daily artisan loaves baked fresh every morning using stone-milled Minnesota and Wisconsin heritage grains.</figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section>
-      <h3>Artisan Breads ($6.50 – $9.50)</h3>
-      <img src="bakery-bread_c.png" alt="Crusty artisan sourdough and seeded loaves displayed on parchment paper inside a bakery case" width="600" height="400">
-      <ul>
-        <li><strong>North Star Signature Country Sourdough ($7.50):</strong> Naturally leavened blend of organic white and stone-milled whole wheat flours.</li>
-        <li><strong>Seeded Nordic Rye ($8.50):</strong> Hearty dark rye loaf packed with toasted sunflower, flax, and caraway seeds.</li>
-        <li><strong>Rosemary Sea Salt Focaccia ($6.50):</strong> Extra-virgin olive oil flatbread topped with fresh rosemary and flaky sea salt.</li>
-        <li><strong>Cinnamon Raisin Walnut Loaf ($9.50):</strong> Soft breakfast loaf swirled with Ceylon cinnamon, sweet raisins, and toasted walnuts.</li>
-      </ul>
-    </section>
+    <section class="interactive-menu">
+      <div class="saved-panel" aria-live="polite">
+        <h2>Your Saved Pre-Order List (<span id="saved-count">0</span>)</h2>
+        <ul id="saved-items-list"></ul>
+        <div class="saved-actions">
+          <a href="contact.html" class="cta-link">Go to Pre-Order Form</a>
+          <button type="button" id="clear-saved-btn" hidden>Clear Saved List</button>
+        </div>
+      </div>
 
-    <section>
-      <h3>Morning Pastries &amp; Cookies ($3.50 – $6.00)</h3>
-      <ul>
-        <li><strong>Classic Butter Croissant ($4.25):</strong> Crisp, honeycomb-layered French-style pastry made with cultured butter.</li>
-        <li><strong>Brown-Butter Chocolate Chunk Cookie ($3.50):</strong> Chewy bakery-style cookie baked with dark chocolate chunks and flaky sea salt.</li>
-        <li><strong>Swedish Cardamom Bun ($4.50):</strong> Hand-twisted sweet yeast bun brushed with vanilla bean syrup and freshly ground cardamom.</li>
-        <li><strong>Seasonal Berry Danish ($5.50):</strong> Crisp puff pastry filled with vanilla pastry cream and local berries.</li>
-      </ul>
-    </section>
+      <div class="filter-bar" role="group" aria-label="Filter bakery items">
+        <button type="button" class="filter-btn active" data-category="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-btn" data-category="breads" aria-pressed="false">Breads</button>
+        <button type="button" class="filter-btn" data-category="pastries" aria-pressed="false">Pastries &amp; Cookies</button>
+        <button type="button" class="filter-btn" data-category="cakes" aria-pressed="false">Cakes &amp; Tarts</button>
+      </div>
 
-    <section>
-      <h3>Cakes &amp; Tarts ($6.50/slice – $48.00 whole)</h3>
-      <ul>
-        <li><strong>Lemon Berry Shortbread Tart ($36.00 whole / $6.50 slice):</strong> Crisp almond shortbread crust filled with bright lemon curd and fresh berries.</li>
-        <li><strong>Dark Chocolate Espresso Cake ($48.00 whole / $7.50 slice):</strong> Three layers of rich cocoa sponge finished with whipped espresso buttercream.</li>
-        <li><strong>Honey Lavender Olive Oil Cake ($42.00 whole / $6.75 slice):</strong> Moist citrus-scented cake glazed with local wildflower honey.</li>
-      </ul>
+      <div id="product-list" class="js-product-grid"></div>
     </section>
   </main>
 
@@ -73,5 +69,6 @@
       </ul>
     </nav>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
